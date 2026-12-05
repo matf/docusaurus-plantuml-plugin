@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.8.19] - 2026-12-05
+
+### Changed
+
+- Bump qs (#64)
+
 ## [1.8.18] - 2026-11-09
 
 ### Changed
@@ -845,7 +851,8 @@ Initial release.
   opt-out.
 - Plugin option validation that rejects unknown keys and out-of-range values at build time.
 
-[Unreleased]: https://github.com/matf/docusaurus-plantuml-plugin/compare/v1.8.18...HEAD
+[Unreleased]: https://github.com/matf/docusaurus-plantuml-plugin/compare/v1.8.19...HEAD
+[1.8.19]: https://github.com/matf/docusaurus-plantuml-plugin/compare/v1.8.18...v1.8.19
 [1.8.18]: https://github.com/matf/docusaurus-plantuml-plugin/compare/v1.8.17...v1.8.18
 [1.8.17]: https://github.com/matf/docusaurus-plantuml-plugin/compare/v1.8.16...v1.8.17
 [1.8.16]: https://github.com/matf/docusaurus-plantuml-plugin/compare/v1.8.15...v1.8.16
